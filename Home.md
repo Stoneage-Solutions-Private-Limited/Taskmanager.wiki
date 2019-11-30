@@ -31,8 +31,7 @@ Git Concepts :
 
 9. Now create a new branch from it by running this cmd : git checkout -b new_branch_name
 10 . Run this cmd :  git branch  (make sure it will display the newly created branch)
-11. now run this cmd : npm install 
-12. Now you are good to go and start working on your requirements.
+11. Now you are good to go and start working on your requirements.
 
 * **Steps for Pushing your changes/ code to the Git** : 
 
