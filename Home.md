@@ -15,12 +15,12 @@ Git Concepts :
 
 * Git Commands * 
 
-* **Steps for taking the code from azure repository to your local machine** : 
+* **Steps for taking the code from Git repository to your local machine** : 
 
 1. Login to your github account and go to the repositories option .
 2. Click on the clone option and copy the url from there. 
 3. Now come to your local machine and run this cmd on command prompt. 
-    git clone (paste the clone url which you have copied from azure) 
+    git clone (paste the clone url which you have copied from Git) 
 4. It will create the project folder in your local machine. 
 5. Go into that project folder and run this cmd : git branch 
 6. you will see only master branch there as of now.
