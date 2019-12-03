@@ -6,7 +6,7 @@ Git Concepts :
 2. While creating your branch, lets follow one common naming convention .
      e.g  psbabin_login (username + functionality on which you are working)
 3. Please give proper meaningful commit message while committing your code. 
-4. Also, before pushing your code to your branch, take pull from from the origin branch where you have your all updated code [It can be master, uat, sit any branch]. 
+4. Also, before pushing your code to your branch, take pull from from the origin branch where you have your all updated code [It should be dev]. 
  After taking pull from the origin branch, checkout to your branch and merge it. And now you can push your code to your branch.
 
 5. Please don't use Git UI for pushing your code. Will stick to git command line approach only
@@ -41,33 +41,31 @@ Git Concepts :
 4. git commit -m "some meaningful message here related to your task"
 5. git push origin (give your branch name)
 6. Now Go to github and click on your repo, click on New Pull Request Option
-7. Create a pull request from your branch --> sit / uat/ dev etc (depends)
+7. Create a pull request from your branch -->  dev 
 
 Note : try to run git branch and git status command frequently for the safer side :)
 
-* **Steps For taking the Pull from master and then merge it to your branch**. 
+* **Steps For taking the Pull from dev and then merge it to your branch**. 
 
-1. git checkout master 
-2. git pull origin master
+1. git checkout dev
+2. git pull origin dev
 3. git checkout (your_branch_name)
-4. git merge master  
-Note : here I have written master branch for your understanding, it can uat, sit or any other origin branch from where you have created your own branch. 
+4. git merge dev
 
 * **Steps for resolving the conflicts in Git** :  
 
 First of all, Conflict in git means, lets say two or more people are working on same project and working on same functionality. so there are more  chances that, they will have a change in the same file. so when you try to push your code to git and the one who is also working on the same module might have push his code earlier than you, so  git will get confused to whose code it should accept. That's why it gives you conflict.
 *  Considering the scenario , where you have created a Pull Request of your branch to Master branch and while merging if conflicts occurs, then follow below steps on your local machine.
-1. git checkout master  (here instead of master , it might be sit / uat / dev etc )
-2. git pull origin master
+1. git checkout dev 
+2. git pull origin dev
 3. git checkout (give here your branch name where conflict occurs)
-4. git merge master 
+4. git merge dev
 5. After running the above commands, on your local machine it will give you the same conflicts. 
 6. Go to that file and resolve it by accepting the code you want.   
 7. once conflict is resolve , run this cmd : git status
 8. git add .
 9. git commit -m "conflict resolved"
 10. git push origin (your_branch_name) 
-Note :  I am using master branch reference here just for understanding, it can be any origin branch (uat / sit / dev etc).
 
 **Some basic  git commands with their meaning :** 
 
